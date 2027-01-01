@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://south/surface.gdshader" id="1_uv2ri"]
+[ext_resource type="Texture2D" path="res://south/tex/brick_cream.png" id="2_rmlaf"]
+[ext_resource type="Texture2D" path="res://south/tex/brick_cream_n.png" id="3_78ni2"]
+
+[resource]
+resource_name = "brick_cream"
+render_priority = 0
+shader = ExtResource("1_uv2ri")
+shader_parameter/albedo_tex = ExtResource("2_rmlaf")
+shader_parameter/normal_tex = ExtResource("3_78ni2")
+shader_parameter/bump = 1.0
+shader_parameter/rough = 0.85
+shader_parameter/glass = true
+shader_parameter/bays = null

@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://south/surface.gdshader" id="1_et4kf"]
+[ext_resource type="Texture2D" path="res://south/tex/fence.png" id="2_maavv"]
+[ext_resource type="Texture2D" path="res://south/tex/fence_n.png" id="3_4p2nw"]
+
+[resource]
+resource_name = "fence"
+render_priority = 0
+shader = ExtResource("1_et4kf")
+shader_parameter/albedo_tex = ExtResource("2_maavv")
+shader_parameter/normal_tex = ExtResource("3_4p2nw")
+shader_parameter/bump = 1.0
+shader_parameter/rough = 0.5
+shader_parameter/glass = false
+shader_parameter/bays = null

@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://nature/tree.gdshader" id="1_5vg1d"]
+[ext_resource type="Texture2D" path="res://south/tex/leaves.png" id="2_gmnru"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_5vg1d")
+shader_parameter/albedo_tex = ExtResource("2_gmnru")
+shader_parameter/leaves = true
+shader_parameter/from = 0.0
+shader_parameter/to = 75.0

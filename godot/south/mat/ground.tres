@@ -1,0 +1,17 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://south/ground.gdshader" id="1_kxpl8"]
+[ext_resource type="Texture2D" path="res://south/tex/bush.png" id="2_q642m"]
+[ext_resource type="Texture2D" path="res://south/tex/lawn.png" id="3_hevmo"]
+[ext_resource type="Texture2D" path="res://south/tex/asphalt_s.png" id="4_k0mdv"]
+[ext_resource type="Texture2D" path="res://south/tex/sand.png" id="5_r3mgd"]
+[ext_resource type="Texture2D" path="res://south/tex/verge.png" id="6_g4d1e"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_kxpl8")
+shader_parameter/verge = ExtResource("6_g4d1e")
+shader_parameter/lawn = ExtResource("3_hevmo")
+shader_parameter/paved = ExtResource("4_k0mdv")
+shader_parameter/sand = ExtResource("5_r3mgd")
+shader_parameter/bush = ExtResource("2_q642m")

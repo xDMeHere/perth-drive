@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://map/facade.gdshader" id="1_2uril"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_2uril")
+shader_parameter/cell = Vector2(3.2, 3.7)
+shader_parameter/solid = Vector2(0.36, 0.38)
+shader_parameter/wall = null
+shader_parameter/glass = null
+shader_parameter/tinted = null
+shader_parameter/shop = false
+shader_parameter/mirror = 0.2
+shader_parameter/homes = false

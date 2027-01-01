@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://south/surface.gdshader" id="1_ed84k"]
+[ext_resource type="Texture2D" path="res://south/tex/asphalt_s.png" id="2_d4t1q"]
+[ext_resource type="Texture2D" path="res://south/tex/asphalt_n.png" id="3_8xh61"]
+
+[resource]
+resource_name = "asphalt"
+render_priority = 0
+shader = ExtResource("1_ed84k")
+shader_parameter/albedo_tex = ExtResource("2_d4t1q")
+shader_parameter/normal_tex = ExtResource("3_8xh61")
+shader_parameter/bump = 0.25
+shader_parameter/rough = 0.88
+shader_parameter/glass = false
+shader_parameter/bays = null

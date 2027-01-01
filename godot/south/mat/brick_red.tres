@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://south/surface.gdshader" id="1_8yqqo"]
+[ext_resource type="Texture2D" path="res://south/tex/brick_red.png" id="2_q1ei0"]
+[ext_resource type="Texture2D" path="res://south/tex/brick_red_n.png" id="3_pew45"]
+
+[resource]
+resource_name = "brick_red"
+render_priority = 0
+shader = ExtResource("1_8yqqo")
+shader_parameter/albedo_tex = ExtResource("2_q1ei0")
+shader_parameter/normal_tex = ExtResource("3_pew45")
+shader_parameter/bump = 1.0
+shader_parameter/rough = 0.85
+shader_parameter/glass = true
+shader_parameter/bays = null

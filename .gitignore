@@ -1,0 +1,17 @@
+# Only the game, the build scripts and this page belong here.
+/*
+!/.gitignore
+!/README.md
+!/godot/
+!/scripts/
+!/renders/
+/renders/*
+!/renders/Willetton in the game.png
+godot/.godot/
+godot/android/
+__pycache__/
+*.pyc
+.DS_Store
+*.blend
+*.blend1
+*.log

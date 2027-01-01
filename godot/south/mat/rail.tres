@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://south/surface.gdshader" id="1_60f1v"]
+[ext_resource type="Texture2D" path="res://south/tex/rail.png" id="2_yiwq4"]
+[ext_resource type="Texture2D" path="res://south/tex/rail_n.png" id="3_jrruw"]
+
+[resource]
+resource_name = "rail"
+render_priority = 0
+shader = ExtResource("1_60f1v")
+shader_parameter/albedo_tex = ExtResource("2_yiwq4")
+shader_parameter/normal_tex = ExtResource("3_jrruw")
+shader_parameter/bump = 1.0
+shader_parameter/rough = 0.95
+shader_parameter/glass = false
+shader_parameter/bays = null

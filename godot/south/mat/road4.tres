@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://south/surface.gdshader" id="1_jdrbf"]
+[ext_resource type="Texture2D" path="res://map/perth_visual_road_4lane.png" id="2_4giaw"]
+
+[resource]
+resource_name = "road4"
+render_priority = 0
+shader = ExtResource("1_jdrbf")
+shader_parameter/albedo_tex = ExtResource("2_4giaw")
+shader_parameter/bump = 0.0
+shader_parameter/rough = 0.88
+shader_parameter/glass = false
+shader_parameter/bays = null

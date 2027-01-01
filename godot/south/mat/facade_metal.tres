@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://south/surface.gdshader" id="1_2kbgg"]
+[ext_resource type="Texture2D" path="res://south/tex/facade_metal.png" id="2_ew08u"]
+[ext_resource type="Texture2D" path="res://map/night/night_metal.png" id="3_vocg4"]
+
+[resource]
+resource_name = "facade_metal"
+render_priority = 0
+shader = ExtResource("1_2kbgg")
+shader_parameter/albedo_tex = ExtResource("2_ew08u")
+shader_parameter/night_tex = ExtResource("3_vocg4")
+shader_parameter/bump = 0.0
+shader_parameter/rough = 0.45
+shader_parameter/glass = false
+shader_parameter/bays = null

@@ -1,0 +1,49 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/world.gd" id="1"]
+[ext_resource type="PackedScene" path="res://map/perth_visual.glb" id="2"]
+[ext_resource type="PackedScene" path="res://map/perth_backdrop.glb" id="3"]
+[ext_resource type="PackedScene" path="res://map/perth_collision.glb" id="4"]
+[ext_resource type="Script" path="res://scripts/streamer.gd" id="5"]
+
+[sub_resource type="Sky" id="sky"]
+
+[sub_resource type="Environment" id="env"]
+background_mode = 2
+sky = SubResource("sky")
+ambient_light_source = 3
+ambient_light_color = Color(0.74, 0.74, 0.72, 1)
+ambient_light_sky_contribution = 0.12
+tonemap_mode = 3
+tonemap_white = 6.0
+ssao_enabled = true
+ssao_radius = 2.0
+ssao_intensity = 1.5
+glow_enabled = true
+glow_intensity = 0.5
+fog_enabled = true
+fog_mode = 1
+fog_depth_begin = 900.0
+fog_depth_end = 26000.0
+fog_sky_affect = 0.0
+
+[node name="World" type="Node3D"]
+script = ExtResource("1")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("env")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-0.66, -2.18, 0)
+shadow_enabled = true
+directional_shadow_max_distance = 420.0
+directional_shadow_blend_splits = true
+
+[node name="City" parent="." instance=ExtResource("2")]
+
+[node name="Backdrop" parent="." instance=ExtResource("3")]
+
+[node name="Collision" parent="." instance=ExtResource("4")]
+
+[node name="South" type="Node3D" parent="."]
+script = ExtResource("5")

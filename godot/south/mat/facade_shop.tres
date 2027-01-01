@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://map/facade.gdshader" id="1_lcn0f"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_lcn0f")
+shader_parameter/cell = Vector2(4, 3.6)
+shader_parameter/solid = Vector2(0.06, 0.2)
+shader_parameter/wall = null
+shader_parameter/glass = null
+shader_parameter/tinted = null
+shader_parameter/shop = true
+shader_parameter/mirror = 0.05
+shader_parameter/homes = false

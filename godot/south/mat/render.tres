@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://south/surface.gdshader" id="1_ojvxi"]
+[ext_resource type="Texture2D" path="res://south/tex/render.png" id="2_xvm5f"]
+[ext_resource type="Texture2D" path="res://south/tex/render_n.png" id="3_srl8a"]
+
+[resource]
+resource_name = "render"
+render_priority = 0
+shader = ExtResource("1_ojvxi")
+shader_parameter/albedo_tex = ExtResource("2_xvm5f")
+shader_parameter/normal_tex = ExtResource("3_srl8a")
+shader_parameter/bump = 1.0
+shader_parameter/rough = 0.85
+shader_parameter/glass = true
+shader_parameter/bays = null

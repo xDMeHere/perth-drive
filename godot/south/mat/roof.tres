@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://south/surface.gdshader" id="1_12nq7"]
+[ext_resource type="Texture2D" path="res://map/perth_visual_roof.png" id="2_37dss"]
+
+[resource]
+resource_name = "roof"
+render_priority = 0
+shader = ExtResource("1_12nq7")
+shader_parameter/albedo_tex = ExtResource("2_37dss")
+shader_parameter/bump = 0.0
+shader_parameter/rough = 0.9
+shader_parameter/glass = false
+shader_parameter/bays = null

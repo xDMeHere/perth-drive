@@ -1,0 +1,35 @@
+PERTH DRIVE FOR MAC
+
+Needs a Mac with an Apple chip (M1 or newer).
+
+1. Double-click "Perth Drive". The first time, macOS says it cannot check the app, because it is not registered with Apple.
+2. Press Done, then open System Settings > Privacy & Security, scroll down and press "Open Anyway" next to Perth Drive.
+   After that it opens normally.
+
+If it runs slowly, press Esc and change Picture quality to Medium or Low.
+
+HOW TO PLAY
+New career: start on L plates in a cheap hatch. Do jobs, earn money, buy and upgrade cars, unlock races. It saves itself.
+Free drive: every car at once, including the 300 km/h one.
+
+PLAYING TOGETHER (free, up to 8 players, everyone needs the same version)
+- From the title screen choose "Play with friends". One player presses "Host online". The game asks that player's home router to let friends in, and shows a join code
+  such as FW000-0AZY1. Send the code to your friends. It works until the host quits.
+- Everyone else types the code and presses "Join a friend". Windows and Mac players can play together.
+  You start next to the host. Press J to jump to a friend.
+- To race: anyone presses Y and picks a race. Everybody is put on the start line together.
+- If the system asks the host about the firewall, allow it.
+- If the router refuses, forward UDP port 24560 to the host's computer, or put everyone on a free private network app
+  such as Tailscale and use the code shown for it.
+- The join code contains the host's internet address. Only give it to people you trust.
+- To keep a game open without playing, use "Start a Server.command". It needs very little power and prints the same kind of code.
+
+KEYS
+W A S D or arrows drive, Space handbrake, F get out or in, R back to the road, C camera, M map and sat nav,
+Y jobs and races, V garage, U radio, O photo mode, J jump to a friend, G horn, K sound on or off,
+F11 full screen, H all the keys, Esc menu. You can change the keys under Controls. A gamepad works too.
+
+Map data (c) OpenStreetMap contributors, available under the Open Database Licence: https://www.openstreetmap.org/copyright
+Many building outlines: Microsoft GlobalMLBuildingFootprints, same licence: https://github.com/microsoft/GlobalMLBuildingFootprints
+Elevation: AWS Terrain Tiles.
+Made with Godot Engine (MIT licence): https://godotengine.org/license
